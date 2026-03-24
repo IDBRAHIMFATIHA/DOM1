@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shopping Cart</title>
+    <link rel="stylesheet" href="dom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cart-container">
+        <h1 class="cart-title">Shopping Bag</h1>
+
+        <div class="cart-items">
+            <div class="item">
+                <div class="item-actions">
+                    <button class="delete-btn"><i class="fas fa-trash-alt"></i></button>
+                    <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="item-details">
+                    <p class="product-name">Vintage Headphones</p>
+                </div>
+                <div class="quantity-controls">
+                    <button class="minus-btn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="plus-btn">+</button>
+                </div>
+                <div class="price-container">
+                    $<span class="unit-price">150</span>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-actions">
+                    <button class="delete-btn"><i class="fas fa-trash-alt"></i></button>
+                    <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="item-details">
+                    <p class="product-name">Smart Watch</p>
+                </div>
+                <div class="quantity-controls">
+                    <button class="minus-btn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="plus-btn">+</button>
+                </div>
+                <div class="price-container">
+                    $<span class="unit-price">250</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="total-section">
+            <hr>
+            <h2>Total: $<span id="final-price">400</span></h2>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
